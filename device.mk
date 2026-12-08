@@ -315,6 +315,9 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.composer@2.2 \
     android.hardware.graphics.composer@2.3 \
     android.hardware.graphics.composer@2.4
+
+# GSI
+$(call inherit-product, $(SRC_TARGET_DIR)/product/developer_gsi_keys.mk)
  
 # Freeform MultiwindowAdd commentMore actions
 PRODUCT_COPY_FILES += \
